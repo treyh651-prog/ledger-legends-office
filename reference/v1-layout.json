@@ -1,0 +1,90 @@
+{
+  "canvas": {
+    "w": 1600,
+    "h": 1040,
+    "units": "mockup px"
+  },
+  "camera": "3/4 top-down; each room shows its back wall (dark blue, gold trim) at the top",
+  "rooms": [
+    {
+      "id": "lift",
+      "name": "Elevator",
+      "x": 40,
+      "y": 40,
+      "w": 300,
+      "h": 200,
+      "floor": "wood",
+      "purpose": "Onboarding, imports, shift change, hires and firings"
+    },
+    {
+      "id": "waiting",
+      "name": "Waiting room",
+      "x": 40,
+      "y": 240,
+      "w": 300,
+      "h": 380,
+      "floor": "wood",
+      "purpose": "Blocked on the client; outbox tray and days-waiting clock"
+    },
+    {
+      "id": "breakdown",
+      "name": "Breakdown Room",
+      "x": 40,
+      "y": 620,
+      "w": 300,
+      "h": 380,
+      "floor": "crashout",
+      "purpose": "Software broke; the only red on the floor"
+    },
+    {
+      "id": "staff",
+      "name": "Staff floor",
+      "x": 340,
+      "y": 40,
+      "w": 860,
+      "h": 680,
+      "floor": "wood",
+      "purpose": "Desks; back wall has window, logo, Hall of Legends, close board"
+    },
+    {
+      "id": "break",
+      "name": "Break room",
+      "x": 340,
+      "y": 720,
+      "w": 860,
+      "h": 280,
+      "floor": "breakroom",
+      "purpose": "Coffee, cooler, microwave, ping-pong, fridge, couch; antics"
+    },
+    {
+      "id": "review",
+      "name": "Review office",
+      "x": 1200,
+      "y": 40,
+      "w": 360,
+      "h": 400,
+      "floor": "wood",
+      "purpose": "Two gold-trimmed boss desks on a purple rug; review queue"
+    },
+    {
+      "id": "watchtower",
+      "name": "Watchtower",
+      "x": 1200,
+      "y": 440,
+      "w": 360,
+      "h": 220,
+      "floor": "wood",
+      "purpose": "Anomalies; bell rings, folder goes to the Review office"
+    },
+    {
+      "id": "archive",
+      "name": "Archive",
+      "x": 1200,
+      "y": 660,
+      "w": 360,
+      "h": 340,
+      "floor": "wood",
+      "purpose": "Closed months; ledger shelves and the vault door"
+    }
+  ]
+}

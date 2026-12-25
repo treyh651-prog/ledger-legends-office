@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ledger Legends multiverse temp roster</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&amp;family=IBM+Plex+Sans:wght@400;600&amp;display=swap">
+<style>
+body{margin:0;background:#1b2a4a}
+a{color:#d4a84b}a:hover{color:#f0cf7e}
+</style>
+</helmet>
+<div style="width: 1620px; height: 1320px; box-sizing: border-box; padding: 48px; background: #1b2a4a; font-family: 'IBM Plex Sans', system-ui, sans-serif; color: #e8e4d8; display: flex; flex-direction: column; gap: 32px">
+  <header style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; border-bottom: 2px solid #a67c3d; padding-bottom: 20px">
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <p style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 16px; letter-spacing: 2px; color: #d4a84b">LEDGER LEGENDS</p>
+      <h1 style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 44px; font-weight: 700; color: #f3ead2">Multiverse temp roster</h1>
+    </div>
+    <p style="margin: 0; max-width: 520px; font-size: 16px; line-height: 1.5; color: #b7c1d6">Twenty temps from across the multiverse, run by the two accountants. Pick 15 for the floor. Each card lists their crash-out for the Breakdown Room.</p>
+  </header>
+  <div style="display: flex; gap: 32px; align-items: flex-start">
+    <div style="width: 360px; flex-shrink: 0; display: flex; flex-direction: column; gap: 16px">
+      <section style="box-sizing: border-box; background: #22335a; border: 2px solid #d4a84b; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px; align-items: center">
+        <p style="margin: 0; align-self: flex-start; font-family: 'Silkscreen', monospace; font-size: 14px; color: #ff6b5e">BOSS I · ACCOUNTANT (YOU)</p>
+        <div style="background: #e9dfc7; border-radius: 10px; padding: 16px; display: flex; justify-content: center">
+          <div aria-hidden="true" style="display: grid; grid-template-columns: repeat(20, 10px); grid-auto-rows: 10px">
+            <sc-for list="{{boss1.px}}" as="p" hint-placeholder-count="400">
+              <div style="width: 10px; height: 10px; background: {{p.c}}"></div>
+            </sc-for>
+          </div>
+        </div>
+        <h2 style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 24px; color: #f3ead2">The Fallen</h2>
+        <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #e8e4d8; text-align: center">Angelic demon. Cracked gold halo, horns, one white wing and one black, burning red eyes. Carries a flaming sword.</p>
+        <p style="margin: 0; font-size: 13px; line-height: 1.5; color: #b7c1d6; text-align: center">Patrol: glides between desks; the halo flares when a close is approved.</p>
+      </section>
+      <section style="box-sizing: border-box; background: #22335a; border: 2px solid #d4a84b; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px; align-items: center">
+        <p style="margin: 0; align-self: flex-start; font-family: 'Silkscreen', monospace; font-size: 14px; color: #ff6b5e">BOSS II · ACCOUNTANT</p>
+        <div style="background: #e9dfc7; border-radius: 10px; padding: 16px; display: flex; justify-content: center">
+          <div aria-hidden="true" style="display: grid; grid-template-columns: repeat(20, 10px); grid-auto-rows: 10px">
+            <sc-for list="{{boss2.px}}" as="p" hint-placeholder-count="400">
+              <div style="width: 10px; height: 10px; background: {{p.c}}"></div>
+            </sc-for>
+          </div>
+        </div>
+        <h2 style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 24px; color: #f3ead2">The Leviathan</h2>
+        <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #e8e4d8; text-align: center">Crowned abyssal jellyfish with a mouth full of fangs and red eyes. Wields the Reckoning Scythe.</p>
+        <p style="margin: 0; font-size: 13px; line-height: 1.5; color: #b7c1d6; text-align: center">Patrol: drifts in silence; the lights dim as it passes.</p>
+      </section>
+    </div>
+    <div style="flex: 1; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px">
+      <sc-for list="{{cast}}" as="c" hint-placeholder-count="20">
+        <article style="background: #22335a; border: 1px solid #34477a; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px; min-height: 228px; box-sizing: border-box">
+          <div style="display: flex; justify-content: space-between; align-items: center">
+            <span style="font-family: 'Silkscreen', monospace; font-size: 13px; color: #d4a84b">#{{c.num}}</span>
+          </div>
+          <div style="background: #e9dfc7; border-radius: 8px; padding: 8px; display: flex; justify-content: center">
+            <div aria-hidden="true" style="display: grid; grid-template-columns: repeat(16, 7px); grid-auto-rows: 7px">
+              <sc-for list="{{c.px}}" as="p" hint-placeholder-count="256">
+                <div style="width: 7px; height: 7px; background: {{p.c}}"></div>
+              </sc-for>
+            </div>
+          </div>
+          <h3 style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 15px; color: #f3ead2">{{c.name}}</h3>
+          <p style="margin: 0; font-size: 13px; line-height: 1.4; color: #e8e4d8">{{c.tag}}</p>
+          <p style="margin: 0; font-size: 12px; line-height: 1.4; color: #b7c1d6">Crash-out: {{c.crash}}</p>
+        </article>
+      </sc-for>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1620,"height":1320}}'>
+class Component extends DCLogic {
+  build(rows, pal, size) {
+    var n = size || 16;
+    var base = { k: "#16121f", w: "#ffffff" };
+    var colors = Object.assign({}, base, pal);
+    var out = [];
+    for (var r = 0; r < n; r++) {
+      var row = (rows[r] || "") + "........................";
+      row = row.slice(0, n);
+      for (var i = 0; i < n; i++) {
+        var ch = row.charAt(i);
+        out.push({ c: ch === "." ? "transparent" : (colors[ch] || "#16121f") });
+      }
+    }
+    return out;
+  }
+  renderVals() {
+    var S = [
+      { name: "Vexl", tag: "A brain in a jar on a rolling chair. Unfailingly polite.", crash: "the jar fogs up and bubbles.",
+        pal: { l: "#9aa3ad", g: "#bfe6ef", p: "#f2a3bd", q: "#c8618a", c: "#8a5a2b" },
+        rows: ["", ".....kkkkkk.....", "....kllllllk....", "...kkkkkkkkkkk..", "...kgggggggggk..", "...kgqpppppqgk..", "...kgpqppqppgk..", "...kgpkpppkpgk..", "...kgqpppppqgk..", "...kgggggggggk..", "...kkkkkkkkkkk..", "......kcck......", "......kcck......", "...kkkkkkkkkk...", "...k..k..k..k...", ""] },
+      { name: "Margaret", tag: "Lobster in a pantsuit from Dimension 9. Speaks in sticky notes.", crash: "goes bright red and snaps at nothing.",
+        pal: { r: "#e0483c", d: "#5a5f6b", s: "#8d93a1" },
+        rows: ["..kk........kk..", ".krrk......krrk.", ".krrrk....krrrk.", "..krrk....krrk..", "...kk.kkkk.kk...", "......krrrrk....", ".....krwkkwrk...", ".....krrrrrrk...", "......krrrrk....", ".....ksssssk....", "....ksswwsssk...", "...krsssssssrk..", "....ksssssssk...", ".....ksssssk....", ".....kss.ssk....", ".....kdd.ddk...."] },
+      { name: "Glorp", tag: "A gelatinous cube. The staplers inside are not his.", crash: "melts into a puddle.",
+        pal: { j: "#7fd6a0", l: "#c4f0d3", m: "#7a7f8a", o: "#e58a3a" },
+        rows: ["", "...kkkkkkkkkk...", "..kjjjjjjjjjjk..", "..kjlljjjjjjjk..", "..kjljjkwjkwjk..", "..kjjjjkkjkkjk..", "..kjjjjjjjjjjk..", "..kjjjkkkkjjjk..", "..kjjjjjjjjjjk..", "..kjmmmjjjjjjk..", "..kjjmjjjjoojk..", "..kjjjjjjjoojk..", "..kjjjjjjjjjjk..", "...kkkkkkkkkk...", "", ""] },
+      { name: "Kevin", tag: "Unimaginable cosmic power. Chose to be an unpaid intern.", crash: "turns into a terrifying giant, then shrinks back embarrassed.",
+        pal: { v: "#9b6bea", y: "#f6d65a", b: "#4d8be0" },
+        rows: ["", "..y.........y...", "......kkkk......", ".....kvvvvk..y..", "....kvvvvvvk....", "....kvwvvwvk....", "....kvvvvvvk....", "....kvvkkvvk....", ".y...kvvvvk.....", "......kbbk......", ".....kvwwvk.....", ".....kvvvvk..y..", "......kvvk......", "......k..k......", "", ""] },
+      { name: "Unit 7", tag: "A vending machine that became sentient and joined payroll.", crash: "OUT OF ORDER sign, coins spilling out.",
+        pal: { t: "#2a9d8f", g: "#cfeee9", y: "#f2c443", r: "#e05a4a", b: "#4d8be0" },
+        rows: ["..kkkkkkkkkkk...", "..ktttttttttk...", "..ktkgggggktk...", "..ktkgkgkgktk...", "..ktkgggggktk...", "..ktkkkkkkktk...", "..ktgggggggtk...", "..ktgyrgybgtk...", "..ktgggggggtk...", "..ktgrbgyrgtk...", "..ktgggggggtk...", "..ktkkkkkkktk...", "..kttttkktttk...", "..ktttttttttk...", "..kkkkkkkkkkk...", "...k.......k...."] },
+      { name: "Clipboard Wraith", tag: "Appears behind you with a clipboard. Just wants a signature.", crash: "flickers like bad reception.",
+        pal: { h: "#6c5a94", y: "#f6d65a", c: "#a0703a" },
+        rows: ["", ".....kkkkk......", "....khhhhhk.....", "....khhhhhhk....", "....khkkkkkhk...", "....khkykykhk...", "....khkkkkkhk...", "...khhhhhhhhhk..", "...khhhccccchk..", "...khhhcwwwchk..", "...khhhcwkwchk..", "...khhhcwwwchk..", "...khhhccccchk..", "..khhhhhhhhhhhk.", "..kh.h.hh.h.hk..", "...k.k..k..k...."] },
+      { name: "Spore Council", tag: "Three mushrooms who decide everything by committee. Slowly.", crash: "all three argue and puff spores.",
+        pal: { a: "#d9534f", b: "#b07a3c", c: "#e6c35c", s: "#f3ead2" },
+        rows: ["", "", "......kkkk......", ".....kbbwbk.....", ".kkk.kbbbbk.kkk.", "kaaak.kkkk.kccck", "kawak.kssk.kcwck", ".kkk..kwkk..kkk.", "..ks..kssk..sk..", ".kwk..kssk..kwk.", ".ksk..kssk..ksk.", ".kkk..kkkk..kkk.", "", "", "", ""] },
+      { name: "Zib-Zab", tag: "Six arms, four coffees, zero chill.", crash: "spills all four coffees at once.",
+        pal: { a: "#8bc34a", o: "#9b5f2e" },
+        rows: ["", "......kkkk......", ".....kaaaak.....", "....kawaawak....", "....kaaaaaak....", "....kakkkkak....", ".....kaaaak.....", ".ok.kaaaaaak.ko.", "..kkaaaaaaaakk..", ".ok.kaaaaaak.ko.", "..kkaaaaaaaakk..", ".ok.kaaaaaak.ko.", ".....kaaaak.....", ".....ka..ak.....", ".....kk..kk.....", ""] },
+      { name: "Tim", tag: "A small moon with a face. Orbits his own desk.", crash: "eclipse. He goes dark.",
+        pal: { m: "#c9c9d1", d: "#9a9aa6", y: "#d4a84b" },
+        rows: ["", "", ".....kkkkkk.....", "...kkmmmmmmkk...", "..kmmmdmmmmmmk..", "..kmmddmmmmdmk..", ".kmmmmmmmmmmmmk.", ".kmmwkmmmmwkmmk.", ".kmmmmmmmmmmmmk.", ".kmmdmmkkkmmmmk.", "..kmmmmmmmmdmk..", "..kmdmmmmmmmmk..", "...kkmmmmmmkk...", ".....kkkkkk.....", "..yyyyyyyyyyyy..", ""] },
+      { name: "Grandmaw Squelch", tag: "Ancient many-eyed horror. Knits everyone a sweater.", crash: "every eye spins a different way.",
+        pal: { e: "#5fb3a1", s: "#e07aa0", y: "#f2c443" },
+        rows: ["", "....kkkkkkkk....", "...keeeeeeeek...", "..kewkeewkeewk..", "..keeeewkeeeek..", "..kewkeeeewkek..", "...keeekkeeek...", "...kssssssssk...", "..kssyssssyssk..", "..kssssssssssk..", "..kssssssssssk..", "...kekekkekek...", "..ke.ek..ke.ek..", ".ke..ek..ke..ek.", ".kk...k..k...kk.", ""] },
+      { name: "Chad Prime", tag: "A slightly different Chad shows up from another dimension daily.", crash: "glitches between versions.",
+        pal: { f: "#e8b48a", h: "#6b4226", p: "#f0c040", d: "#4a5568" },
+        rows: ["", ".....kkkkkk.....", "....khhhhhhk....", "....khhhhhhhk...", "....kffffffk....", "....kkkkfwfk....", "....kffffffk....", "....kfkkkkfk....", ".....kffffk.....", "....kppppppk....", "...kppwppwppk...", "..kfppppppppfk..", "...kppppppppk...", "....kddddddk....", "....kdd..ddk....", "....kkk..kkk...."] },
+      { name: "Pip", tag: "A toaster with anxiety. Pops toast when startled.", crash: "smoke and burnt toast everywhere.",
+        pal: { t: "#c8ccd2", b: "#d9a05b", r: "#e05a4a", u: "#8fd0f0" },
+        rows: ["", "", "....kk....kk....", "...kbbk..kbbk...", "...kbbk..kbbk...", "..kkkkkkkkkkkk..", ".ukttttttttttk..", "..ktwkttttwktk..", "..kttttttttttk..", "..ktttkkkktttk..", "..kttttttttttk..", "..ktttttttttrk..", "..kkkkkkkkkkkk..", "...k........k...", "", ""] },
+      { name: "The Void", tag: "A small black hole in a necktie. So sorry about your paperwork.", crash: "the whole room swirls into him.",
+        pal: { v: "#7a4fd1", r: "#d9534f", p: "#ffffff" },
+        rows: ["..p...........p.", ".....vvvvvv.....", "...vvkkkkkkvv...", "..vkkkkkkkkkkv..", ".vkkwkkkkkwkkkv.", ".vkkkkkkkkkkkkv.", ".vkkkkkkkkkkkkv.", ".vkkkkwwwkkkkkv.", "..vkkkkkkkkkkv..", "...vvkkrrkkvv...", ".....vvrrvv.....", ".......rr.......", "......rrrr......", ".......rr.......", "", ""] },
+      { name: "Nebula", tag: "A living cloud of stardust in glasses.", crash: "rains on her own desk.",
+        pal: { n: "#b9a7e8", y: "#f6d65a" },
+        rows: ["", "", "", ".....nnnn.......", "...nnnnnnnnn....", "..nnnnnnnnnnnn..", ".nnkkknnnkkknnn.", ".nnkwknnnkwknnn.", "nnnkkkkkkkkknnn.", "nnnnnnnnnnnnnnn.", ".nnnnnkkknnnnn..", "..nnnnnnnnnnn...", "...y..y...y.....", "", "", ""] },
+      { name: "Bartholomew", tag: "A crystal being who throws rainbows when happy.", crash: "cracks appear down his body.",
+        pal: { c: "#7fe0f0", d: "#3aa8c8", r: "#e05a4a", o: "#f0943a", y: "#f6d65a", g: "#6cc04a", b: "#4d8be0", v: "#9b6bea" },
+        rows: ["", ".......k........", "......kck.......", ".....kccdk......", "....kwccddk.....", "...kwcccdddk....", "..kwckcckdddk...", "..kccccccddddk..", "..kcccckkdddk...", "...kcccccddk....", "....kcccddk.....", ".....kccdk......", "......kck.......", ".......k........", "....roygbv......", ""] },
+      { name: "Ferngus", tag: "A carnivorous plant who went vegan. Mentions it constantly.", crash: "snaps at the office fern.",
+        pal: { g: "#5cb85c", m: "#e07aa0", o: "#c8693b" },
+        rows: ["", "....kkkkkk......", "...kgkggkgk.....", "..kgwgwgwggk....", "..kmmmmmmmmk....", "..kmmmmmmmmk....", "..kgwgwgwgwk....", "...kgggggk......", "......kgk.......", "..kgk.kgk.kgk...", "...kggkgkggk....", ".....kkgkk......", "...kkkkkkkkk....", "...kooooooook...", "....kooooook....", ".....kkkkkk....."] },
+      { name: "Sheila", tag: "A pterodactyl who time-traveled in on a field trip and stayed.", crash: "screeches and flaps in circles.",
+        pal: { p: "#e09a5a", d: "#b06a35", y: "#f2c443" },
+        rows: ["", "", ".kk.............", "..kpk...........", "...kpppk........", "...kpwkpyyyyk...", "....kppppkkk....", "kk...kppk.......", "kddk.kpppk..kddk", ".kdddkpppkkdddk.", "..kdddpppddddk..", "...kkdpppddkk...", ".....kpppk......", ".....kp.pk......", ".....kk.kk......", ""] },
+      { name: "Doug", tag: "Accounts Payable. Several raccoons in a trench coat.", crash: "the coat drops and the raccoons scatter.",
+        pal: { r: "#9a9aa0", t: "#b08850", y: "#f2c443" },
+        rows: ["", "....kk...kk.....", "...krrkkkrrk....", "...krrrrrrrk....", "...kkwkrkwkk....", "...krrrkrrrk....", "....krrrrrk.....", "...kttttttttk...", "..kttkttttkttk..", "..ktttttttttttk.", "..krtttyttttrk..", "...ktttttttttk..", "...kttttyttttk..", "...ktttttttttk..", "...krrk...krrk..", "...kkk.....kkk.."] },
+      { name: "Mold-ridge", tag: "A sourdough starter in a jar. Keeps growing.", crash: "overflows the jar.",
+        pal: { d: "#f3e3c3", g: "#bfe6ef", o: "#ffffff", l: "#d4a84b" },
+        rows: ["", "....dddddd......", "...ddddddddd....", "..ddkdddkddd....", "..dddddddddd....", "...kkkkkkkkk....", "...kgdddddgk....", "...kgdodddgk....", "...kgdddddgk....", "...kgddoddgk....", "...kgdddddgk....", "...kglllllgk....", "...kgdddddgk....", "...kkkkkkkkk....", "", ""] },
+      { name: "Commodore Fizz", tag: "Retired space captain made of soda bubbles. Still in uniform.", crash: "goes flat.",
+        pal: { s: "#f7d36b", o: "#fff6d6", u: "#4f7cc4", y: "#d4a84b" },
+        rows: ["....kkkkkkk.....", "...kwwwwwwwk...o", "...kwwwyywwwk...", "..kkkkkkkkkkk...", "....ksssssk..o..", "...kskssskssk...", "...ksossssosk...", "...ksskkkkssk...", "....kssssssk....", "...kuuuuuuuuk...", "..kuuyuuuuyuuk..", "..kuuuuyuuuuuk..", "..ksuuuuuuuusk..", "...kuuuuuuuuk...", "...kuuk..kuuk...", "...kkk....kkk..."] }
+    ];
+    var self = this;
+    var cast = S.map(function (c, i) {
+      return { num: i + 1, name: c.name, tag: c.tag, crash: c.crash, px: self.build(c.rows, c.pal) };
+    });
+    var boss1 = { px: this.build([
+      "......yyyyyyy.....o.",
+      ".....y.......y...oo.",
+      "......yyy.yyy....of.",
+      "......h.kkkk.h...ff.",
+      ".....hkksssskkh..ff.",
+      "......ksrssrsk...ff.",
+      "......kssssssk...ff.",
+      "......kskwwksk..bbbb",
+      ".......kkkkkk....b..",
+      "wwww..kayyyyakkbk...",
+      "wwwwwkaaayyaaakddddd",
+      ".wwwwkaaaaaaaakdddd.",
+      "..wwwkayyyyyyakddd..",
+      "...wwkaaaaaaaakdd...",
+      "....wkaaakkaaakd....",
+      "......kaak.kaak.....",
+      "......kkk...kkk.....",
+      "", "", ""
+    ], { y: "#f2c443", h: "#8b1e2e", s: "#c9b8d6", r: "#ff2d2d", a: "#2c3e6b", w: "#f7f3e8", d: "#2b2236", f: "#ff7a2f", o: "#ffd23f", b: "#8a5a2b" }, 20) };
+    var boss2 = { px: this.build([
+      "sssss...y.y.y.y.....",
+      "...sss..yyyyyyy.....",
+      "....b.kkkkkkkkkkk...",
+      "....b.kglllllllgk...",
+      "....bkgllgggggllgk..",
+      "....bkggrrgggrrggk..",
+      "....bkgggggggggggk..",
+      "...kbkgkwkwkwkwkgk..",
+      "...kbkggkkkkkkkggk..",
+      "...kbkkkkkkkkkkkkk..",
+      "....b.t.t.tt.t.t.t..",
+      "....bt.t.t..t.t.t.t.",
+      "....b.t..t.tt.t..t..",
+      "....bt..t..t..t..t..",
+      "....b.t..t.t.t..t...",
+      "....b..t...t...t....",
+      "....b...............",
+      "", "", ""
+    ], { s: "#c9ced6", y: "#f2c443", b: "#5a3a1e", g: "#5a2d82", l: "#8a4fc4", r: "#ff2d2d", t: "#2a8f8f" }, 20) };
+    return { cast: cast, boss1: boss1, boss2: boss2 };
+  }
+}
+</script>
+</body>
+</html>
