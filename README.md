@@ -2,6 +2,8 @@
 
 The animated "office" view of Ledger Legends staff. It is a separate project from the bookkeeping app (`treyh651-prog/ledger-legends`) and shares no code with it.
 
+See `docs/OFFICE.md` for the building and floor plan, and `docs/CHARACTERS.md` for the cast and how they behave.
+
 ## feed-endpoint/
 
 `business-feed.ts` and its test were taken out of the bookkeeping app. They held the `GET /api/business-feed` route, which gave the office each client's live status: broken, waiting, review, closed, working or idle. Without it, the office runs on demo data.
