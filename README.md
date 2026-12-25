@@ -10,6 +10,7 @@ See `docs/OFFICE.md` for the building and floor plan, and `docs/CHARACTERS.md` f
 | --- | --- |
 | `docs/OFFICE.md` | The building, floor plan v2, rooms and routes (source of truth) |
 | `docs/CHARACTERS.md` | The two bosses and 20 temps, behavior and statuses (source of truth) |
+| `docs/office-design.md` | The full original design doc: purpose, build phases, look and feel, art spec, staff, bosses, daily rhythm, antics, Breakdown Room, honesty rules, constraints and open questions. Written before v2 |
 | `docs/fun-layer.md` | Shifts, firing and hiring, crash-outs, and every antic, sci-fi and spooky event, with the rules that keep fun from hiding real problems. Written before v2; its note at the top lists what still conflicts |
 | `art/antics.json` | All 38 fun events as data: when each can run, who's in it, a beat-by-beat storyboard, timing, v1 or v2 |
 | `art/sprites.json` | Editable pixel maps for all 22 characters (temps 16x16, bosses 20x20) |
